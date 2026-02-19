@@ -1,0 +1,13 @@
+# Compiled binaries
+producer
+consumer
+simple_pipe
+bidirectional
+
+# Text/data files
+*.txt
+*.log
+
+# Object files
+*.o
+*.out
